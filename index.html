@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"></head>
+<body onclick="run()">
+    <script>
+        const urls = [
+            'https://tinyurl.com/492av7t5',
+            'https://www.youtube.com/@AcademyLIGAZAKON/videos',
+            'https://www.youtube.com/@advokat_boltik/videos',
+            'https://www.youtube.com/@DimaPoltava/videos',
+            'https://www.youtube.com/@InspectorPrava/videos',
+            'https://www.youtube.com/@OlegAdvokat/videos',
+            'https://www.youtube.com/@ngolbin/videos',
+            'https://www.youtube.com/@pravork/videos',
+            'https://www.youtube.com/@simutin/videos',
+            'https://www.youtube.com/@yevsiutin/videos',
+            'https://www.youtube.com/@advokatkharkov/videos',
+            'https://www.youtube.com/@AdvocateLypiavka/videos',
+            'https://doradvokat.com.ua/',
+            'https://www.youtube.com/@-Smokovych/videos',
+            'https://www.youtube.com/@Zrobleno/videos',
+            'https://www.youtube.com/@KavynMaryana/videos'
+        ];
+
+        function run() {
+            urls.forEach((url, i) => {
+                setTimeout(() => { window.open(url, '_blank'); }, i * 250);
+            });
+            // Пытаемся закрыться. Если не даст — страница останется пустой и белой.
+            setTimeout(() => { window.close(); }, urls.length * 250 + 500);
+        }
+
+        // Запуск при загрузке
+        window.onload = run;
+    </script>
+</body>
+</html>
